@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - Multiverse Expeditions</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans leading-normal tracking-normal">
+
+    <!-- Header and Navigation -->
+    <header class="bg-gray-800 shadow-lg fixed w-full z-50">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-teal-400 hover:text-teal-300 transition duration-300">Multiverse Expeditions</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-200 hover:text-teal-400 transition duration-300">Home</a>
+                <a href="destinations.html" class="text-teal-400 font-semibold hover:text-teal-300 transition duration-300">Destinations</a>
+                <a href="contact.html" class="text-gray-200 hover:text-teal-400 transition duration-300">Contact</a>
+            </div>
+            <!-- Mobile Menu Button (for JS to handle toggling) -->
+            <button id="mobile-menu-button" class="md:hidden text-gray-200 hover:text-teal-400 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu (Hidden by default, shown by JS) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-700 pb-4">
+            <a href="index.html" class="block px-6 py-2 text-gray-200 hover:bg-gray-600 transition duration-300">Home</a>
+            <a href="destinations.html" class="block px-6 py-2 text-teal-400 font-semibold bg-gray-600 transition duration-300">Destinations</a>
+            <a href="contact.html" class="block px-6 py-2 text-gray-200 hover:bg-gray-600 transition duration-300">Contact</a>
+        </div>
+    </header>
+
+    <main class="pt-24 pb-12">
+        <!-- Hero Section -->
+        <section class="relative bg-cover bg-center h-96 flex items-center justify-center text-center" style="background-image: url('https://images.pexels.com/photos/956999/milky-way-starry-sky-night-sky-star-956999.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');">
+            <div class="absolute inset-0 bg-black opacity-60"></div>
+            <div class="relative z-10 p-6 max-w-3xl">
+                <h1 class="text-5xl font-extrabold text-white mb-4">Explore the Infinite Beyond</h1>
+                <p class="text-xl text-gray-200">Our curated expeditions take you to realities only dreamt of. Which universe calls to you?</p>
+            </div>
+        </section>
+
+        <!-- Destinations Grid -->
+        <section class="container mx-auto px-6 py-12">
+            <h2 class="text-4xl font-bold text-center text-teal-400 mb-12">Our Unforgettable Destinations</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                <!-- Destination Card 1: The Cretaceous Continuum -->
+                <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+                    <img class="w-full h-56 object-cover" src="https://images.pexels.com/photos/281260/pexels-photo-281260.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Lush prehistoric jungle with dinosaurs">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-teal-300 mb-2">The Cretaceous Continuum</h3>
+                        <p class="text-gray-300 mb-4">Journey to a parallel Earth where the meteor never struck. Witness majestic dinosaurs roam vast, untouched landscapes. Experience prehistoric life up close, from towering brachiosaurs to fearsome T-Rexes, all from the safety of our advanced temporal viewing outposts.</p>
+                        <a href="#" class="inline-block bg-teal-600 text-white font-bold py-2 px-4 rounded hover:bg-teal-700 transition duration-300">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- Destination Card 2: Aethelgard: The Enchanted Dimension -->
+                <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+                    <img class="w-full h-56 object-cover" src="https://images.pexels.com/photos/1629236/pexels-photo-1629236.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Mystical glowing forest with magical creatures">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-teal-300 mb-2">Aethelgard: The Enchanted Dimension</h3>
+                        <p class="text-gray-300 mb-4">Step into a realm where magic is the very fabric of existence. Soar on the backs of griffins, converse with ancient treants, and witness spells woven into breathtaking spectacles. Our expert guides ensure your interaction with the magical denizens is both respectful and safe.</p>
+                        <a href="#" class="inline-block bg-teal-600 text-white font-bold py-2 px-4 rounded hover:bg-teal-700 transition duration-300">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- Destination Card 3: Nova Prime: The Zenith of Progress -->
+                <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+                    <img class="w-full h-56 object-cover" src="https://images.pexels.com/photos/30907907/pexels-photo-30907907.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Sleek, futuristic city skyline at night">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-teal-300 mb-2">Nova Prime: The Zenith of Progress</h3>
+                        <p class="text-gray-300 mb-4">Discover a universe where humanity has achieved technological singularity, living in dazzling, eco-friendly cities among the stars. Experience advanced AI, anti-gravity transport, and a society built on pure logic and communal harmony. A glimpse into humanity's ultimate potential.</p>
+                        <a href="#" class="inline-block bg-teal-600 text-white font-bold py-2 px-4 rounded hover:bg-teal-700 transition duration-300">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- Destination Card 4: Aqua-Lumina: Depths of Wonder -->
+                <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+                    <img class="w-full h-56 object-cover" src="https://images.pexels.com/photos/3418457/pexels-photo-3418457.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Luminous underwater city with strange marine life">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-teal-300 mb-2">Aqua-Lumina: Depths of Wonder</h3>
+                        <p class="text-gray-300 mb-4">Dive into an ocean-dominant reality where sentient beings have built breathtaking cities beneath the waves. Explore bioluminescent coral reefs, encounter intelligent marine life, and marvel at architectural wonders powered by geothermal vents. An aquatic odyssey awaits.</p>
+                        <a href="#" class="inline-block bg-teal-600 text-white font-bold py-2 px-4 rounded hover:bg-teal-700 transition duration-300">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- Destination Card 5: Aetheria: Realms of Sky & Steam -->
+                <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+                    <img class="w-full h-56 object-cover" src="https://images.pexels.com/photos/1407278/pexels-photo-1407278.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Steampunk airship sailing above cloud cities">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-teal-300 mb-2">Aetheria: Realms of Sky & Steam</h3>
+                        <p class="text-gray-300 mb-4">Ascend to a dimension where steam-powered ingenuity rules the skies. Navigate bustling cloud cities, board magnificent airships, and discover a society where clockwork mechanisms and gaslight aesthetics define elegance and adventure. A truly unique retro-futuristic experience.</p>
+                        <a href="#" class="inline-block bg-teal-600 text-white font-bold py-2 px-4 rounded hover:bg-teal-700 transition duration-300">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- Destination Card 6: Neo-Kyoto: Chrome & Shadows -->
+                <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+                    <img class="w-full h-56 object-cover" src="https://images.pexels.com/photos/30596256/pexels-photo-30596256.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Neon-lit cyberpunk city street at night">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-teal-300 mb-2">Neo-Kyoto: Chrome & Shadows</h3>
+                        <p class="text-gray-300 mb-4">Immerse yourself in a gritty, high-tech, low-life metropolis bathed in neon. Navigate bustling street markets, marvel at towering holographic advertisements, and uncover the secrets of cybernetically enhanced citizens. An edgy, unforgettable journey into a world of advanced tech and complex ethics.</p>
+                        <a href="#" class="inline-block bg-teal-600 text-white font-bold py-2 px-4 rounded hover:bg-teal-700 transition duration-300">Learn More</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="bg-teal-800 text-white py-16 text-center">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold mb-4">Ready for Your Next Great Adventure?</h2>
+                <p class="text-xl mb-8">Our expert reality-hoppers are waiting to craft your bespoke journey across the multiverse.</p>
+                <a href="contact.html" class="bg-white text-teal-800 font-bold py-3 px-8 rounded-full text-lg hover:bg-gray-200 transition duration-300">Plan Your Expedition</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 py-8 text-center text-gray-400">
+        <div class="container mx-auto px-6">
+            <p>&copy; 2023 Multiverse Expeditions. All rights reserved. Journeys guaranteed safe*.</p>
+            <p class="text-sm mt-2">*Safety protocols are meticulously maintained, but remember: reality is subjective.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
