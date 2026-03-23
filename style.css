@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;500;700&display=swap');
+
+/* Root CSS Variables */
+:root {
+    /* Colors */
+    --primary-bg: #0A0A0F; /* Deep space black */
+    --secondary-bg: #1A1A2E; /* Dark blue-purple for cards/sections */
+    --accent-1: #8E2DE2; /* Vibrant purple (portal/magic) */
+    --accent-2: #4A00E0; /* Deeper purple */
+    --accent-glow-start: #8E2DE2; /* Glow effect start color */
+    --accent-glow-end: #7028E0; /* Glow effect end color */
+    --text-primary: #E0E0E0; /* Light grey for primary text */
+    --text-secondary: #B0B0B0; /* Slightly dimmer grey for descriptions */
+    --border-color: #3A3A4D; /* Subtle border */
+    --gradient-1: linear-gradient(90deg, #8E2DE2 0%, #4A00E0 100%); /* Purple gradient */
+
+    /* Fonts */
+    --font-heading: 'Orbitron', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Transitions */
+    --transition-fast: 0.2s ease-in-out;
+    --transition-medium: 0.4s ease-in-out;
+
+    /* Shadows & Effects */
+    --shadow-glow-purple: 0 0 15px rgba(142, 45, 226, 0.6);
+    --shadow-glow-deep-purple: 0 0 25px rgba(74, 0, 224, 0.8);
+}
+
+/* Base Styles (only what Tailwind doesn't dictate globally or custom definitions) */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text-primary);
+    background-color: var(--primary-bg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden; /* Prevent horizontal scroll from potential animations */
+}
+
+/* Selection Color */
+::selection {
+    background-color: var(--accent-1);
+    color: var(--primary-bg);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    background: var(--primary-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--accent-1);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-2);
+}
+
+/* Utility Classes (Custom, not covered by Tailwind) */
+
+/* Text Glow Effect */
+.glow-text {
+    text-shadow: 0 0 8px var(--accent-glow-start), 0 0 15px var(--accent-glow-end);
+    animation: pulse-glow 3s infinite alternate ease-in-out;
+}
+
+/* Interactive Hover Effects */
+.interactive-hover-glow:hover {
+    box-shadow: var(--shadow-glow-purple);
+    transform: translateY(-2px);
+    transition: var(--transition-fast);
+}
+
+.interactive-hover-scale:hover {
+    transform: scale(1.03);
+    transition: var(--transition-fast);
+}
+
+.interactive-button-glow:hover {
+    box-shadow: var(--shadow-glow-deep-purple);
+    background: var(--gradient-1); /* Applies gradient on hover for buttons */
+    transition: var(--transition-medium);
+}
+
+/* Card-like elements with subtle depth/glassmorphism */
+.card-glassmorphism {
+    background: rgba(26, 26, 46, 0.4); /* Use rgba for transparency */
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(58, 58, 77, 0.5);
+    border-radius: 12px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    transition: var(--transition-fast);
+}
+
+.card-glassmorphism:hover {
+    box-shadow: 0 4px 35px rgba(0, 0, 0, 0.3), var(--shadow-glow-purple);
+    border-color: rgba(142, 45, 226, 0.7);
+}
+
+/* Interactive link with underline glow */
+.link-hover-glow {
+    position: relative;
+    transition: color var(--transition-fast);
+}
+.link-hover-glow::before {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--accent-1);
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform var(--transition-medium) ease-out;
+}
+.link-hover-glow:hover::before {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+.link-hover-glow:hover {
+    color: var(--accent-1);
+}
+
+/* Keyframe Animations */
+@keyframes pulse-glow {
+    0% { text-shadow: 0 0 8px var(--accent-glow-start), 0 0 15px var(--accent-glow-end); }
+    100% { text-shadow: 0 0 12px var(--accent-glow-end), 0 0 20px var(--accent-glow-start); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInScale {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes backgroundPan {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes warp-in {
+    0% {
+        opacity: 0;
+        transform: scale(0.6) perspective(1000px) rotateY(45deg);
+        filter: blur(5px);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) perspective(1000px) rotateY(0deg);
+        filter: blur(0);
+    }
+}
+
+@keyframes portal-spin {
+    0% { transform: rotate(0deg) scale(0.8); opacity: 0.7; }
+    50% { transform: rotate(180deg) scale(1); opacity: 1; }
+    100% { transform: rotate(360deg) scale(0.8); opacity: 0.7; }
+}
+
+/* Animation Classes */
+.animate-fade-in {
+    animation: fadeIn 1s ease-out forwards;
+}
+
+.animate-fade-in-scale {
+    animation: fadeInScale 0.8s ease-out forwards;
+}
+
+/* For background image/overlay that needs to move */
+.animate-bg-pan {
+    animation: backgroundPan 30s ease-in-out infinite;
+    background-size: 200% 200%; /* Required for panning effect */
+}
+
+/* For elements appearing as if from a portal */
+.animate-warp-in {
+    animation: warp-in 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+/* For decorative portal elements */
+.animate-portal-spin {
+    animation: portal-spin 8s linear infinite;
+}
+
+/* Custom font class (if not applied via Tailwind utilities) */
+.font-heading {
+    font-family: var(--font-heading);
+}
