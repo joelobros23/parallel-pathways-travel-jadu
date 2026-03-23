@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum Expeditions - Your Gateway to the Multiverse</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans">
+
+    <!-- Header and Navigation -->
+    <header class="bg-gray-800 shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-bold text-teal-400 hover:text-teal-300 transition duration-300">
+                Quantum Expeditions
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-200 hover:text-teal-400 text-lg font-medium transition duration-300">Home</a>
+                <a href="destinations.html" class="text-gray-200 hover:text-teal-400 text-lg font-medium transition duration-300">Destinations</a>
+                <a href="contact.html" class="text-gray-200 hover:text-teal-400 text-lg font-medium transition duration-300">Contact</a>
+            </div>
+            <button class="md:hidden text-gray-200 hover:text-teal-400 focus:outline-none" aria-label="Toggle navigation">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </nav>
+        <!-- Mobile Navigation (hidden by default, can be toggled by JS) -->
+        <div class="md:hidden bg-gray-700 py-2 hidden" id="mobile-menu">
+            <a href="index.html" class="block px-6 py-2 text-gray-200 hover:bg-gray-600 hover:text-teal-400 transition duration-300">Home</a>
+            <a href="destinations.html" class="block px-6 py-2 text-gray-200 hover:bg-gray-600 hover:text-teal-400 transition duration-300">Destinations</a>
+            <a href="contact.html" class="block px-6 py-2 text-gray-200 hover:bg-gray-600 hover:text-teal-400 transition duration-300">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative h-screen flex items-center justify-center text-center overflow-hidden">
+            <img src="https://images.pexels.com/photos/1274260/pexels-photo-1274260.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Multiverse Background" class="absolute inset-0 w-full h-full object-cover opacity-60">
+            <div class="absolute inset-0 bg-gradient-to-t from-gray-900 to-transparent"></div>
+            <div class="relative z-10 p-8 max-w-4xl mx-auto">
+                <h1 class="text-6xl font-extrabold text-white leading-tight mb-6 animate-pulse">
+                    Journey Beyond Imagination
+                </h1>
+                <p class="text-2xl text-gray-200 mb-8 font-light">
+                    Explore Alternate Realities and Parallel Universes with Unmatched Safety and Style.
+                </p>
+                <a href="destinations.html" class="bg-teal-600 hover:bg-teal-700 text-white font-bold py-4 px-10 rounded-full text-xl transition duration-300 transform hover:scale-105 shadow-lg">
+                    Begin Your Expedition
+                </a>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="py-20 bg-gray-900">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-5xl font-bold text-teal-400 mb-12">Who We Are</h2>
+                <div class="max-w-3xl mx-auto">
+                    <p class="text-xl text-gray-300 leading-relaxed mb-8">
+                        Quantum Expeditions is not just a travel agency; we are your exclusive navigators to the infinite possibilities of the multiverse. Specializing in curated, bespoke journeys, we open portals to dimensions where history diverged, where magic thrives, and where wonders beyond your wildest dreams await.
+                    </p>
+                    <p class="text-xl text-gray-300 leading-relaxed">
+                        From the primordial jungles of a dinosaur-ruled Earth to the glittering spires of a magic-infused realm, our expeditions are meticulously planned for safety, luxury, and unparalleled discovery. Trust us to craft your unforgettable voyage across the fabric of reality.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Expeditions Section -->
+        <section class="py-20 bg-gray-800">
+            <div class="container mx-auto px-6">
+                <h2 class="text-5xl font-bold text-teal-400 text-center mb-16">Featured Realities</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    <!-- Expedition 1 -->
+                    <div class="bg-gray-700 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+                        <img src="https://images.pexels.com/photos/1407278/pexels-photo-1407278.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Mystical Forest" class="w-full h-64 object-cover">
+                        <div class="p-8">
+                            <h3 class="text-3xl font-semibold text-teal-300 mb-4">The Aetherian Wilds</h3>
+                            <p class="text-gray-300 text-lg mb-6">
+                                Venture into a dimension where ancient magic shapes the very landscape. Forests glow with arcane energy, and mythical creatures roam free. A truly enchanting escape for the adventurous spirit.
+                            </p>
+                            <a href="destinations.html#aetherian" class="bg-teal-500 hover:bg-teal-600 text-white font-bold py-3 px-6 rounded-full text-md transition duration-300">
+                                Explore This Reality
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Expedition 2 -->
+                    <div class="bg-gray-700 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+                        <img src="https://images.pexels.com/photos/30907907/pexels-photo-30907907.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Dinosaur Realm" class="w-full h-64 object-cover">
+                        <div class="p-8">
+                            <h3 class="text-3xl font-semibold text-teal-300 mb-4">Chronos Cretaceous</h3>
+                            <p class="text-gray-300 text-lg mb-6">
+                                Step back in time to an Earth where the dinosaurs never vanished. Witness colossal titans in their natural habitat, guided by our expert paleontological expedition leaders.
+                            </p>
+                            <a href="destinations.html#chronos" class="bg-teal-500 hover:bg-teal-600 text-white font-bold py-3 px-6 rounded-full text-md transition duration-300">
+                                Explore This Reality
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Expedition 3 -->
+                    <div class="bg-gray-700 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+                        <img src="https://images.pexels.com/photos/30596256/pexels-photo-30596256.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Futuristic City" class="w-full h-64 object-cover">
+                        <div class="p-8">
+                            <h3 class="text-3xl font-semibold text-teal-300 mb-4">Neo-Metropolis Prime</h3>
+                            <p class="text-gray-300 text-lg mb-6">
+                                Immerse yourself in a technologically advanced future. Towering neon cities, flying vehicles, and cybernetic marvels await. Experience the zenith of alternate human civilization.
+                            </p>
+                            <a href="destinations.html#neo-metropolis" class="bg-teal-500 hover:bg-teal-600 text-white font-bold py-3 px-6 rounded-full text-md transition duration-300">
+                                Explore This Reality
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="py-20 bg-gray-900">
+            <div class="container mx-auto px-6">
+                <h2 class="text-5xl font-bold text-teal-400 text-center mb-16">Why Choose Quantum Expeditions?</h2>
+                <div class="grid md:grid-cols-3 gap-10">
+                    <!-- Feature 1 -->
+                    <div class="text-center p-8 bg-gray-800 rounded-lg shadow-xl hover:shadow-2xl transition duration-300">
+                        <svg class="w-20 h-20 mx-auto text-teal-500 mb-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.007 12.007 0 002.944 12c0 2.871 1.025 5.516 2.812 7.551a12.007 12.007 0 0014.232 0c1.787-2.035 2.812-4.68 2.812-7.551a12.007 12.007 0 00-3.098-8.616z"></path>
+                        </svg>
+                        <h3 class="text-2xl font-semibold text-teal-300 mb-4">Unrivaled Safety Protocols</h3>
+                        <p class="text-gray-300 text-lg">
+                            Our cross-dimensional travel is backed by cutting-edge technology and rigorous safety procedures, ensuring your journey is secure and comfortable.
+                        </p>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div class="text-center p-8 bg-gray-800 rounded-lg shadow-xl hover:shadow-2xl transition duration-300">
+                        <svg class="w-20 h-20 mx-auto text-teal-500 mb-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 4V2m-4 2V2m-4 2V2m-9 1h10l2 2m0 0l2 2m-3 7v3m-2-3v3m-2-3v3m-2-3v3m-2-3v3m-2-3v3m-2-3v3m-2-3v3m-2-3v3m-2-3v3"></path>
+                        </svg>
+                        <h3 class="text-2xl font-semibold text-teal-300 mb-4">Bespoke Journeys</h3>
+                        <p class="text-gray-300 text-lg">
+                            Every expedition is tailored to your desires. From destination selection to on-site amenities, your journey is uniquely yours.
+                        </p>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div class="text-center p-8 bg-gray-800 rounded-lg shadow-xl hover:shadow-2xl transition duration-300">
+                        <svg class="w-20 h-20 mx-auto text-teal-500 mb-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                        <h3 class="text-2xl font-semibold text-teal-300 mb-4">Expert Multiverse Guides</h3>
+                        <p class="text-gray-300 text-lg">
+                            Our team comprises seasoned chrononauts, xenobotanists, and reality-bending historians, ensuring an insightful and engaging experience.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="py-20 bg-gray-700 text-center">
+            <div class="container mx-auto px-6">
+                <h2 class="text-5xl font-bold text-white mb-8">Ready to Traverse the Cosmos?</h2>
+                <p class="text-2xl text-gray-200 mb-12 max-w-2xl mx-auto">
+                    The multiverse awaits your discovery. Contact us today to start planning your unparalleled journey.
+                </p>
+                <a href="contact.html" class="bg-purple-600 hover:bg-purple-700 text-white font-bold py-4 px-10 rounded-full text-xl transition duration-300 transform hover:scale-105 shadow-lg">
+                    Contact Our Navigators
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 py-10">
+        <div class="container mx-auto px-6 text-center text-gray-400">
+            <p class="mb-4 text-lg">&copy; 2023 Quantum Expeditions. All Rights Reserved. Dimensions may vary.</p>
+            <div class="flex justify-center space-x-6">
+                <a href="index.html" class="hover:text-teal-400 transition duration-300">Home</a>
+                <a href="destinations.html" class="hover:text-teal-400 transition duration-300">Destinations</a>
+                <a href="contact.html" class="hover:text-teal-400 transition duration-300">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
